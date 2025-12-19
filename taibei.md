@@ -1,0 +1,24 @@
+## Tawian
+### Taibei
+  - 맛집
+    - Liu Shandong Beef Noodles (우육면, 미슐랭 1스타)
+      - https://maps.app.goo.gl/ANzBw5Z7jnrx9EWT8
+    - 아종면선 (곱창면)
+      - https://maps.app.goo.gl/6aVH1z16UGRur5PB8
+    - 용허또우장 (대만식 두유)
+      - https://maps.app.goo.gl/2Ey7df18dqXxnf2L7
+    - 진천미 (사천식 전문점)
+      - https://maps.app.goo.gl/YBttE26kiRejgJ2XA
+    - 항주소롱탕포 (딘타이펑과 더불어, 대만 2대 딤섬 전문)
+      - 중정기념당(장개석 총통) 다녀온 다음에 가세요. (바로 옆)
+      - https://maps.app.goo.gl/VBJ4LFaZZhVVD18z7
+    - 딘타이펑 신성점 (101 빌딩점을 이용해도 됨)
+      - https://maps.app.goo.gl/exnSC61ZC59ygc7s7
+  - 특이한 곳
+    - 노천 온천 (수영복 준비 필수, 동네 노인분들 다수 + 외국인 아주 조금)
+      - https://maps.app.goo.gl/snpeA79ihbrWF8YC9
+  - 위스키
+    - 가품양주
+      - https://maps.app.goo.gl/yzTCmd2tDzWQzJRZA
+    - 카바란 위스키 직영점
+      - https://maps.app.goo.gl/ELAb5UrD8YhpMmJC6
